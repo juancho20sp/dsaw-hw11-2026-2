@@ -1,0 +1,33 @@
+{
+  "name": "HW11 — Express REST API",
+  "homeworkNumber": 11,
+  "structure": {
+    "maxPoints": 20,
+    "requiredFiles": [
+      { "path": "api-design.md", "description": "API design document written BEFORE code", "points": 8 },
+      { "path": "deployment.txt", "description": "Vercel deployment URL", "points": 6 }
+    ],
+    "requiredFolders": [
+      { "path": "routes", "description": "Express route files", "points": 6 }
+    ]
+  },
+  "quality": {
+    "maxPoints": 20,
+    "checks": ["eslint"]
+  },
+  "deployment": {
+    "maxPoints": 20,
+    "type": "vercel"
+  },
+  "acceptance": {
+    "maxPoints": 40,
+    "sourcePaths": ["routes", "api-design.md"],
+    "criteria": [
+      "A full CRUD API is implemented for the project's main entity: GET all, GET by id, POST, PUT/PATCH, and DELETE endpoints exist",
+      "HTTP methods are used correctly: GET for reading, POST for creating, PUT/PATCH for updating, DELETE for deleting",
+      "All error responses follow a consistent format: { error: string, code: number } — no plain string errors or inconsistent shapes",
+      "api-design.md documents all endpoints with method, path, request body, and expected response BEFORE the code was written (the doc should feel like a spec, not documentation written after the fact)",
+      "The API is deployed and publicly accessible on Vercel — deployment.txt contains the live URL"
+    ]
+  }
+}
